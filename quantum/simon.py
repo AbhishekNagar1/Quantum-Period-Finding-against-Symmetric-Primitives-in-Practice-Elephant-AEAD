@@ -12,7 +12,7 @@ Algorithm Steps:
 8. Verify recovered secret period s.
 """
 
-from typing import Dict, List, Optional, Tuple, Union
+from typing import Callable, Dict, List, Optional, Tuple, Union
 from qiskit import QuantumCircuit, QuantumRegister, ClassicalRegister
 from qiskit_aer import AerSimulator
 from quantum.gf2_solver import GF2Solver
